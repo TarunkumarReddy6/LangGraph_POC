@@ -1,0 +1,7 @@
+langchain
+langgraph
+langchain-community
+langchain-groq
+requests
+python-dotenv
+tiktoken
